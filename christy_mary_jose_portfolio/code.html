@@ -1,0 +1,695 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christy Mary Jose — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#983224',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A39',
+        'light-on-primary-container': '#FFEDEA',
+        'light-secondary': '#1960A3',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D3E4FF',
+        'light-on-secondary-container': '#00315C',
+        'light-tertiary': '#005F5E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007A79',
+        'light-on-tertiary-container': '#ABFFFD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F5',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F5',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FDF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EF',
+        'light-surface-container': '#F1EDE9',
+        'light-surface-container-high': '#EBE7E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FBDCD6',
+        'light-on-surface-variant': '#57423E',
+        'light-outline': '#8A716D',
+        'light-outline-variant': '#DEC0BB',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F4F0EC',
+        'light-inverse-primary': '#FFB4A7',
+        'dark-primary': '#FFB4A7',
+        'dark-on-primary': '#640C04',
+        'dark-primary-container': '#B84A39',
+        'dark-on-primary-container': '#FFEDEA',
+        'dark-secondary': '#A2C9FF',
+        'dark-on-secondary': '#00315C',
+        'dark-secondary-container': '#015699',
+        'dark-on-secondary-container': '#D3E4FF',
+        'dark-tertiary': '#7AD5D4',
+        'dark-on-tertiary': '#003736',
+        'dark-tertiary-container': '#007A79',
+        'dark-on-tertiary-container': '#ABFFFD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#57423E',
+        'dark-on-surface-variant': '#DEC0BB',
+        'dark-outline': '#A58B86',
+        'dark-outline-variant': '#57423E',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#A43B2C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Editorial Navigation -->
+  <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface">
+    <div class="max-w-6xl mx-auto px-page-margin py-4 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-baseline gap-gutter-sm group">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change ease-state-change">Christy Mary Jose</span>
+        <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant">MCA · Kerala</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#about" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">About</a>
+        <a href="#projects" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Projects</a>
+        <a href="#credentials" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Credentials</a>
+        <a href="#contact" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="mailto:christymary2004@gmail.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          <span data-design-text-token="label-lg">Email Christy</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Full-Bleed Magazine Header Band -->
+    <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-page-margin py-12 md:py-16 flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <!-- COMPONENT: chip-with-icon -->
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-body text-label-sm">
+            <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-sm">Muvattupuzha, Ernakulam, Kerala, India</span>
+          </span>
+
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">MCA Candidate · 2025 – Present</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Christy Mary Jose</h1>
+          <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary text-balance">
+            Full-Stack Web Developer &amp; MCA Student building practical Python, Django, and PHP applications.
+          </p>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-gutter-lg">
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-primary -->
+            <a href="mailto:christymary2004@gmail.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Get in touch</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#projects" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Explore projects</span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg text-light-on-surface-variant">
+            <a href="mailto:christymary2004@gmail.com" class="inline-flex items-center gap-2 hover:text-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">alternate_email</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">christymary2004@gmail.com</span>
+            </a>
+            <a href="tel:+919961965401" class="inline-flex items-center gap-2 hover:text-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">+91 99619 65401</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two-Column Bio & Technical Stack -->
+    <section id="about" class="border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Left Column: Objective & Soft Skills -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Profile &amp; Objective
+          </h2>
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            An enthusiastic and responsible MCA student seeking an opportunity to apply my skills, gain professional experience, and contribute to organizational growth. A quick learner with the ability to adapt to new environments, acquire new skills, and take on challenges with dedication and a willingness to learn.
+          </p>
+
+          <div class="pt-2 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Core Strengths</span>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface font-body text-label-sm">Communication</span>
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface font-body text-label-sm">Teamwork</span>
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface font-body text-label-sm">Quick Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Technical Stack -->
+        <div class="lg:col-span-6 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Technical Skills</h3>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">8 Core Technologies</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-1.5">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">Backend &amp; Languages</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Python, Django, PHP</p>
+              </div>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-1.5">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">Frontend Web</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">HTML, CSS, JavaScript</p>
+              </div>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-1.5">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">Databases</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">SQL, MySQL</p>
+              </div>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-1.5">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">Productivity &amp; Data</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Microsoft Excel</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Filter projects by stack:</span>
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter projects by technology">
+              <!-- COMPONENT: chip-filter-selected -->
+              <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="mono-sm">All</span>
+              </button>
+              <!-- COMPONENT: chip-action -->
+              <button type="button" data-filter="django" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+                <span data-design-text-token="mono-sm">Python / Django</span>
+              </button>
+              <button type="button" data-filter="php" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+                <span data-design-text-token="mono-sm">PHP / MySQL</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alternating Project Showcase Rows -->
+    <section id="projects" class="border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-12 flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Selected Projects
+          </h2>
+          <span id="project-count-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+            Showing 2 of 2 web applications
+          </span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xl">
+          <!-- Project 1: HomeAssist (Image Left, Content Right) -->
+          <!-- COMPONENT: card-action -->
+          <article data-project="django" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-6 bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbya1b91fPudte3fe8xPkgbBmyuNzpJxaxI8JsHGp6l2o3qV5pA0cdhM-k2gGfM3T0Mc-temixn-ZlJxNJEQ4Lx_GABjs_SYfOhw1Msig6X6LQ_IuSvJjgH7MHOIGZxB-XgPE4cQAZNj_upu34AZV9z8lTHntDHVUd3S6I65zJa4Fut8wYZQ2SNkC54NSg7-tl0FIC6e1bsOkXkn07BoE7LXAfFMTymHTuwJpfjFS6ShMiSfKbCWLQHnXANw" alt="Editorial architectural illustration of HomeAssist online household service booking platform" class="w-full h-64 lg:h-full object-cover">
+            </div>
+            <div class="lg:col-span-6 p-6 md:p-8 flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">HomeAssist</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Full-Stack Web App</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-secondary">Online Household Service Provider System</p>
+                </header>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Developed a web-based household service booking platform using HTML, CSS, JavaScript, and Python Django. Implemented user authentication, service booking, payment management, and database operations.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">Python</span>
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">Django</span>
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">HTML &amp; CSS</span>
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">JavaScript</span>
+                </div>
+              </div>
+
+              <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Auth · Booking · Payments</span>
+                <button type="button" data-open-project="homeassist" class="inline-flex items-center gap-1.5 text-light-primary font-body text-label-lg hover:text-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Inspect architecture</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Project 2: FoodOnTrack (Content Left, Image Right) -->
+          <!-- COMPONENT: card-action -->
+          <article data-project="php" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-6 p-6 md:p-8 flex flex-col justify-between gap-gutter-lg order-2 lg:order-1">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">FoodOnTrack</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Web Ordering System</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-secondary">Online Food Delivery System for Train Travelers</p>
+                </header>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Developed a web-based food ordering system using PHP, HTML, CSS, JavaScript, and MySQL. Enabled train passengers to browse menus, place orders, and manage food deliveries efficiently.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">PHP</span>
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">MySQL</span>
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">HTML &amp; CSS</span>
+                  <span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">JavaScript</span>
+                </div>
+              </div>
+
+              <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Menus · Orders · Delivery Tracking</span>
+                <button type="button" data-open-project="foodontrack" class="inline-flex items-center gap-1.5 text-light-primary font-body text-label-lg hover:text-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Inspect architecture</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </div>
+            <div class="lg:col-span-6 bg-light-surface-container-low border-b lg:border-b-0 lg:border-l border-light-outline-variant order-1 lg:order-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAW7docxRJwp7WKla79Cervq39QgULNj9PQTwszFA4TwUa84mcJuwMgWWrIxENmadhRPDG4PC7aNO8nmkik1xOXIl3co7ajT0ESa_qSa99iTmWHbK_trOV0U4SmZfxXOHmZc3IHcyKUQGYPs8g-FI66MxWke8nQWZ-UrpeR61uls2hKEOBSgJ3ajpBdWGPEAbucnleyi0Tm-ld21VA9eNJSL8FiwBZYlqK0zXjBryhlIQuIOK0MCjgpe_vya3q" alt="Editorial illustration of FoodOnTrack passenger train meal ordering platform" class="w-full h-64 lg:h-full object-cover">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Credentials Strip: Education & Certifications -->
+    <section id="credentials" class="border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-page-margin py-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Education -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Education
+          </h2>
+          <div class="grid grid-cols-1 gap-gutter-md">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+              <header class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Master of Computer Applications (MCA)</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">2025 – Present</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Nirmala College Muvattupuzha (Autonomous)
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+              <header class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bachelor of Computer Applications (BCA)</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">2022 – 2025</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Santhigiri College of Computer Sciences, Thodupuzha
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Certifications
+          </h2>
+          <div class="grid grid-cols-1 gap-gutter-md">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0" aria-hidden="true">cloud_done</span>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Cloud Computing</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">NPTEL Certification</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">code_blocks</span>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Core Python with Tkinter</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Desktop GUI &amp; Python Programming</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Form & Social Links Section -->
+  <section id="contact" class="border-b border-light-outline-variant bg-light-surface">
+    <div class="max-w-6xl mx-auto px-page-margin py-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+      <!-- Left Column: Direct Info & Social Links -->
+      <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Get in Touch
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Open to software internships, MCA project collaborations, and entry-level developer roles.
+          </p>
+
+          <div class="pt-2 flex flex-col gap-gutter-sm">
+            <a href="mailto:christymary2004@gmail.com" class="inline-flex items-center gap-2 text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">mail</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">christymary2004@gmail.com</span>
+            </a>
+            <a href="tel:+919961965401" class="inline-flex items-center gap-2 text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">+91 99619 65401</span>
+            </a>
+            <div class="inline-flex items-center gap-2 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Muvattupuzha, Ernakulam, Kerala, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Connect &amp; Profiles</span>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">code</span>
+              <span data-design-text-token="label-sm">GitHub</span>
+            </a>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">work</span>
+              <span data-design-text-token="label-sm">LinkedIn</span>
+            </a>
+
+            <button id="copy-email-btn" type="button" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">content_copy</span>
+              <span id="copy-email-label" data-design-text-token="label-sm">Copy email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Contact Form -->
+      <div class="lg:col-span-7 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 md:p-8">
+        <form id="contact-form" class="flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-1.5">
+              <label for="contact-name" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Your name</label>
+              <input id="contact-name" name="name" type="text" required placeholder="Ananya Nair" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="contact-email" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Email address</label>
+              <input id="contact-email" name="email" type="email" required placeholder="recruiter@company.com" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="contact-subject" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Subject</label>
+            <input id="contact-subject" name="subject" type="text" placeholder="Internship or Junior Developer Opportunity" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="contact-message" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required placeholder="Share role details, timeline, or project inquiry..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"></textarea>
+          </div>
+
+          <div class="pt-1 flex flex-wrap items-center justify-between gap-gutter-md">
+            <span id="contact-status" data-design-text-token="body-md" class="font-body text-body-md text-light-secondary hidden">
+              Message prepared for christymary2004@gmail.com.
+            </span>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ml-auto">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span data-design-text-token="label-lg">Send message</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-light-surface-container-low">
+    <div class="max-w-6xl mx-auto px-page-margin py-6 flex flex-wrap items-center justify-between gap-gutter-md">
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+        Christy Mary Jose · Muvattupuzha, Kerala, India
+      </span>
+      <a href="#top" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change">
+        Back to top
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Detail Modal -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-4">
+    <div class="w-full max-w-xl rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 md:p-8 flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <span id="modal-eyebrow" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Project Architecture</span>
+          <h3 id="modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Project Title</h3>
+          <p id="modal-subtitle" data-design-text-token="title-md" class="font-title text-title-md text-light-secondary">Subtitle</p>
+        </div>
+        <!-- COMPONENT: button-icon -->
+        <button id="close-modal-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close project details" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <p id="modal-summary" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+
+      <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-2">
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface">Key Implemented Modules</span>
+        <ul id="modal-modules" class="list-disc pl-5 font-body text-body-md text-light-on-surface-variant flex flex-col gap-1"></ul>
+      </div>
+
+      <div id="modal-stack" class="flex flex-wrap items-center gap-gutter-xs"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var projects = {
+        homeassist: {
+          eyebrow: 'Python · Django Web Application',
+          title: 'HomeAssist',
+          subtitle: 'Online Household Service Provider System',
+          summary: 'Developed a web-based household service booking platform using HTML, CSS, JavaScript, and Python Django. Designed to connect households with verified local service providers through structured booking and payment flows.',
+          modules: [
+            'User authentication and role-based access control',
+            'Service discovery and online appointment booking',
+            'Payment management and transaction tracking',
+            'Relational database operations powered by Django ORM'
+          ],
+          stack: ['Python', 'Django', 'HTML', 'CSS', 'JavaScript']
+        },
+        foodontrack: {
+          eyebrow: 'PHP · MySQL Web Application',
+          title: 'FoodOnTrack',
+          subtitle: 'Online Food Delivery System for Train Travelers',
+          summary: 'Developed a web-based food ordering system using PHP, HTML, CSS, JavaScript, and MySQL. Built to help train passengers browse station menus, place meal orders, and coordinate on-time delivery.',
+          modules: [
+            'Interactive passenger menu browsing and cart selection',
+            'Station-based order placement and scheduling',
+            'Delivery status management and order fulfillment workflows',
+            'MySQL relational schema for menus, passengers, and orders'
+          ],
+          stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript']
+        }
+      };
+
+      var filterChips = document.querySelectorAll('.filter-chip');
+      var projectCards = document.querySelectorAll('.project-card');
+      var countLabel = document.getElementById('project-count-label');
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          filterChips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.className = 'filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm transition-colors duration-state-change ease-state-change';
+            } else {
+              c.className = 'filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low';
+            }
+          });
+
+          var visibleCount = 0;
+          projectCards.forEach(function (card) {
+            var matches = filter === 'all' || card.getAttribute('data-project') === filter;
+            if (matches) {
+              card.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+          countLabel.textContent = 'Showing ' + visibleCount + ' of 2 web applications';
+        });
+      });
+
+      var modal = document.getElementById('project-modal');
+      var closeModalBtn = document.getElementById('close-modal-btn');
+      var modalEyebrow = document.getElementById('modal-eyebrow');
+      var modalTitle = document.getElementById('modal-title');
+      var modalSubtitle = document.getElementById('modal-subtitle');
+      var modalSummary = document.getElementById('modal-summary');
+      var modalModules = document.getElementById('modal-modules');
+      var modalStack = document.getElementById('modal-stack');
+
+      document.querySelectorAll('[data-open-project]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-open-project');
+          var data = projects[key];
+          if (!data) return;
+          modalEyebrow.textContent = data.eyebrow;
+          modalTitle.textContent = data.title;
+          modalSubtitle.textContent = data.subtitle;
+          modalSummary.textContent = data.summary;
+          modalModules.innerHTML = data.modules.map(function (m) {
+            return '<li>' + m + '</li>';
+          }).join('');
+          modalStack.innerHTML = data.stack.map(function (s) {
+            return '<span data-design-text-token="mono-sm" class="px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface">' + s + '</span>';
+          }).join('');
+          modal.classList.remove('hidden');
+        });
+      });
+
+      closeModalBtn.addEventListener('click', function () {
+        modal.classList.add('hidden');
+      });
+
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) {
+          modal.classList.add('hidden');
+        }
+      });
+
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText('christymary2004@gmail.com').catch(function () {});
+        }
+        copyLabel.textContent = 'Copied!';
+        setTimeout(function () {
+          copyLabel.textContent = 'Copy email';
+        }, 2000);
+      });
+
+      var contactForm = document.getElementById('contact-form');
+      var contactStatus = document.getElementById('contact-status');
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        contactStatus.classList.remove('hidden');
+        contactForm.reset();
+      });
+    })();
+  </script>
+
+
+</body></html>
